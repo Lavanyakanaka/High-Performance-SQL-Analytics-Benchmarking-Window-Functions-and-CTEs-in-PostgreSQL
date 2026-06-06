@@ -1,0 +1,49 @@
+{
+  "query_1": {
+    "wf_ms": 12081.94,
+    "cte_ms": 12214.767,
+    "index_speedup": 0.4917
+  },
+  "query_2": {
+    "wf_ms": 23348.579,
+    "cte_ms": 42389.738,
+    "index_speedup": 1.0
+  },
+  "query_3": {
+    "wf_ms": 30345.9742,
+    "cte_ms": 28342.0071,
+    "index_speedup": 1.0
+  },
+  "query_4": {
+    "wf_ms": 16733.2049,
+    "cte_ms": 17094.4168,
+    "index_speedup": 1.0
+  },
+  "query_5": {
+    "wf_ms": 169682.6391,
+    "cte_ms": 23510.93,
+    "index_speedup": 1.0
+  },
+  "pgbench_results": {
+    "q1": {
+      "wf_tps": 1.725264,
+      "wf_latency_ms": 5796.213,
+      "cte_tps": 1.997276,
+      "cte_latency_ms": 5006.819
+    },
+    "q2": {
+      "wf_tps": 1.410545,
+      "wf_latency_ms": 7089.460,
+      "cte_tps": 1.072779,
+      "cte_latency_ms": 9321.584
+    }
+  },
+  "materialized_view": {
+    "refresh_ms": 20501.9294,
+    "inserted_orders": 10000,
+    "refresh_sql": "sql/benchmark_materialized_view_refresh.sql"
+  },
+  "recursive_referrals": {
+    "csv": "benchmarks/recursive_referrals.csv"
+  }
+}

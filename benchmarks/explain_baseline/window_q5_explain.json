@@ -1,0 +1,133 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Incremental Sort",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 2.55,
+      "Total Cost": 149307.43,
+      "Plan Rows": 1000000,
+      "Plan Width": 50,
+      "Actual Startup Time": 15928.112,
+      "Actual Total Time": 37869.912,
+      "Actual Rows": 1000000,
+      "Actual Loops": 1,
+      "Sort Key": ["user_id", "created_at", "order_id"],
+      "Presorted Key": ["user_id"],
+      "Full-sort Groups": {
+        "Group Count": 24002,
+        "Sort Methods Used": ["quicksort"],
+        "Sort Space Memory": {
+          "Average Sort Space Used": 30,
+          "Peak Sort Space Used": 30
+        }
+      },
+      "Pre-sorted Groups": {
+        "Group Count": 1029,
+        "Sort Methods Used": ["quicksort"],
+        "Sort Space Memory": {
+          "Average Sort Space Used": 2118,
+          "Peak Sort Space Used": 2118
+        }
+      },
+      "Shared Hit Blocks": 1003749,
+      "Shared Read Blocks": 0,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0,
+      "Plans": [
+        {
+          "Node Type": "WindowAgg",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 0.42,
+          "Total Cost": 100035.64,
+          "Plan Rows": 1000000,
+          "Plan Width": 50,
+          "Actual Startup Time": 14692.890,
+          "Actual Total Time": 36915.457,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 1003740,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Index Scan",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Scan Direction": "Forward",
+              "Index Name": "idx_orders_user_created_at",
+              "Relation Name": "orders",
+              "Alias": "orders",
+              "Startup Cost": 0.42,
+              "Total Cost": 72535.64,
+              "Plan Rows": 1000000,
+              "Plan Width": 34,
+              "Actual Startup Time": 2337.779,
+              "Actual Total Time": 32894.039,
+              "Actual Rows": 1000000,
+              "Actual Loops": 1,
+              "Shared Hit Blocks": 1003740,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0
+            }
+          ]
+        }
+      ]
+    },
+    "Planning": {
+      "Shared Hit Blocks": 116,
+      "Shared Read Blocks": 0,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0
+    },
+    "Planning Time": 134.534,
+    "Triggers": [
+    ],
+    "JIT": {
+      "Functions": 7,
+      "Options": {
+        "Inlining": false,
+        "Optimization": false,
+        "Expressions": true,
+        "Deforming": true
+      },
+      "Timing": {
+        "Generation": 76.179,
+        "Inlining": 0.000,
+        "Optimization": 113.940,
+        "Emission": 2226.184,
+        "Total": 2416.303
+      }
+    },
+    "Execution Time": 47621.319
+  }
+]

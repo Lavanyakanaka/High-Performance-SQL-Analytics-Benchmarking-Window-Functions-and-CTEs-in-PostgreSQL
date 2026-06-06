@@ -1,0 +1,11 @@
+flowchart TD
+    A[SQL Query Input] --> B[Parser / Rewriter]
+    B --> C[Plan Generator]
+    C --> D{Is it a CTE?}
+    D -->|Yes| E[Inlining Logic or Materialization Fence]
+    D -->|No| F{Is it a Window Func?}
+    E --> F
+    F -->|Yes| G[Identify Sort Requirements]
+    F -->|No| H[Execution Engine]
+    G --> H
+    H --> I[Result Set]

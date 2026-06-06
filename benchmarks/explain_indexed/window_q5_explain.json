@@ -1,0 +1,133 @@
+﻿[
+  {
+    "Plan": {
+      "Node Type": "Incremental Sort",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 2.59,
+      "Total Cost": 152173.91,
+      "Plan Rows": 1019939,
+      "Plan Width": 50,
+      "Actual Startup Time": 103.847,
+      "Actual Total Time": 3607.211,
+      "Actual Rows": 1020000,
+      "Actual Loops": 1,
+      "Sort Key": ["user_id", "created_at", "order_id"],
+      "Presorted Key": ["user_id"],
+      "Full-sort Groups": {
+        "Group Count": 24412,
+        "Sort Methods Used": ["quicksort"],
+        "Sort Space Memory": {
+          "Average Sort Space Used": 30,
+          "Peak Sort Space Used": 30
+        }
+      },
+      "Pre-sorted Groups": {
+        "Group Count": 1069,
+        "Sort Methods Used": ["quicksort"],
+        "Sort Space Memory": {
+          "Average Sort Space Used": 2145,
+          "Peak Sort Space Used": 2145
+        }
+      },
+      "Shared Hit Blocks": 1023496,
+      "Shared Read Blocks": 0,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0,
+      "Plans": [
+        {
+          "Node Type": "WindowAgg",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 0.42,
+          "Total Cost": 101727.04,
+          "Plan Rows": 1019939,
+          "Plan Width": 50,
+          "Actual Startup Time": 74.702,
+          "Actual Total Time": 3219.911,
+          "Actual Rows": 1020000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 1023487,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Index Scan",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Scan Direction": "Forward",
+              "Index Name": "idx_orders_user_created_at",
+              "Relation Name": "orders",
+              "Alias": "orders",
+              "Startup Cost": 0.42,
+              "Total Cost": 73678.71,
+              "Plan Rows": 1019939,
+              "Plan Width": 34,
+              "Actual Startup Time": 20.089,
+              "Actual Total Time": 1664.643,
+              "Actual Rows": 1020000,
+              "Actual Loops": 1,
+              "Shared Hit Blocks": 1023487,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0
+            }
+          ]
+        }
+      ]
+    },
+    "Planning": {
+      "Shared Hit Blocks": 116,
+      "Shared Read Blocks": 0,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0
+    },
+    "Planning Time": 1.915,
+    "Triggers": [
+    ],
+    "JIT": {
+      "Functions": 7,
+      "Options": {
+        "Inlining": false,
+        "Optimization": false,
+        "Expressions": true,
+        "Deforming": true
+      },
+      "Timing": {
+        "Generation": 0.834,
+        "Inlining": 0.000,
+        "Optimization": 0.788,
+        "Emission": 19.300,
+        "Total": 20.922
+      }
+    },
+    "Execution Time": 3737.654
+  }
+]
